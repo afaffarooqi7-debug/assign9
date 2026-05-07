@@ -1,0 +1,128 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+nav{
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    box-sizing: border-box;
+}
+nav h1{
+    color: rgb(20, 184, 205);
+}
+nav ul li{
+    list-style-type: none;
+    display: inline-block;
+    color: blue;
+}
+nav ul li a{
+    color:  rgb(0, 0, 0);
+    text-decoration-line: none;
+    padding: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+nav ul li a:hover{
+    background-color: rgb(20, 184, 205);
+    color: rgb(211, 17, 211);
+} 
+.main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10%;
+}
+    
+
+.image img {
+   width: 100%;
+    height: auto;
+    height: 50vh;
+    width: 100%;
+}
+.heading h1{
+    color: rgb(85, 39, 129);
+    padding: 0px;
+    text-align: center;
+}
+.heading p{
+    padding: 0;
+    text-align: left;
+}
+.line{
+  border: 0;
+  border-top: 1px solid rgb(106, 103, 103);
+  margin: 15px;
+}
+.main2{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.newproj{
+    background-color: rgb(255, 255, 255);
+    color: rgb(6, 5, 5);
+    padding: 20px;
+    margin: 20px;
+}
+.newproj h3{
+    color:  rgb(20, 184, 205);
+}
+
+@media screen and (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul li { 
+        text-align: center;
+        padding: 5px 0;
+    }
+
+
+    .main {
+        flex-direction: column; 
+        text-align: center;
+        padding: 20px 5%;
+    }
+
+    .heading, .image {
+        width: 100%;
+    }
+
+    .image img {
+        height: auto; 
+    }
+
+    
+    .main2 {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media screen and
+  (max-width: 480px) {
+    nav h1 {
+        font-size: 1.5rem;
+    }
+    
+    .heading h1 {
+        font-size: 1.8rem;
+    }
+
+    .newproj {
+        margin: 10px;
+        padding: 15px;
+    }
+}
+
+
+
+  
